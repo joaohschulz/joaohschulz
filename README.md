@@ -14,7 +14,8 @@
 🎓 Engenharia de Software — UNIGRAN Capital  
 📍 Campo Grande, Mato Grosso do Sul — Brasil  
 🐍 Foco em Python, Django e Desenvolvimento Web  
-🚀 Em busca de oportunidades de estágio em desenvolvimento de software
+💼 Estagiário de TI na Novilho Precoce MS  
+🏆 1º lugar no Hackathon da UNIGRAN
 
 <p>
   <a href="https://github.com/joaohschulz">
@@ -43,7 +44,8 @@ Tenho interesse em compreender todo o processo de desenvolvimento de software, d
 - 🌐 Desenvolvendo aplicações web com HTML, CSS e JavaScript.
 - ⚙️ Aprendendo sobre APIs REST, arquitetura de software e boas práticas.
 - 📚 Estudando programação orientada a objetos e estruturas de dados.
-- 🎯 Buscando minha primeira oportunidade de estágio na área de desenvolvimento.
+- 💼 Estagiário de TI na **Novilho Precoce MS**.
+- 🏆 Campeão do **Hackathon da UNIGRAN** (1º lugar).
 
 ---
 
@@ -90,13 +92,13 @@ Tenho interesse em compreender todo o processo de desenvolvimento de software, d
 
 Projetos desenvolvidos durante minha jornada de aprendizado, buscando colocar em prática conceitos de programação, desenvolvimento web, banco de dados e arquitetura de software.
 
-### 🏛️ Resolve Nova Esperança — Sistema de Gestão de Chamados
+### 🏛️ Resolve Nova Esperança — Sistema de Gestão de Chamados 🏆
 
-Plataforma web desenvolvida durante um hackathon, com o objetivo de aproximar a população do poder público. O sistema permite que moradores registrem chamados relacionados a problemas urbanos e acompanhem suas solicitações, facilitando a comunicação com a administração pública.
+Plataforma web desenvolvida durante o Hackathon da UNIGRAN, onde conquistou o **1º lugar**, com o objetivo de aproximar a população do poder público. O sistema permite que moradores registrem chamados relacionados a problemas urbanos e acompanhem suas solicitações, facilitando a comunicação com a administração pública.
 
 **Tecnologias:** Python, Django, HTML, CSS e banco de dados.
 
-📌 **Contexto:** Projeto desenvolvido durante um hackathon.
+🏆 **Conquista:** 1º lugar no Hackathon da UNIGRAN.
 
 🔗 [![GitHub](https://img.shields.io/badge/Visualizar_Projeto-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/joaohschulz/Sistema-Gestao-Chamados)
 
@@ -165,9 +167,9 @@ Aplicação web voltada ao gerenciamento de livros, com funcionalidades relacion
 
 ## 🎯 Objetivos Profissionais
 
-Meu objetivo é conquistar minha primeira oportunidade como **estagiário em desenvolvimento de software**, preferencialmente na área de backend.
+Atualmente atuo como **estagiário de TI na Novilho Precoce MS**, onde aplico na prática os conhecimentos da graduação e contribuo com projetos reais.
 
-Busco uma oportunidade para aplicar os conhecimentos adquiridos na graduação, aprender com desenvolvedores experientes e contribuir com projetos reais.
+Meu objetivo é continuar evoluindo como **desenvolvedor de software**, preferencialmente na área de backend, aprendendo com profissionais experientes e entregando soluções de valor.
 
 Tenho interesse em atuar com:
 
